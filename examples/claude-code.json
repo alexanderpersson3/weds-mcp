@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "weds": {
+      "type": "http",
+      "url": "https://app.weds.se/mcp",
+      "headers": {
+        "Authorization": "Bearer YOUR_WEDS_MCP_TOKEN"
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "se.weds/mcp",
+  "title": "Weds.se Social Media MCP Server",
+  "description": "EU-hosted (Sweden) social media scheduling, drafting, media upload, analytics, and publishing MCP server with 39 workspace-scoped tools for Claude, ChatGPT, and Grok.",
+  "version": "1.0.0",
+  "websiteUrl": "https://weds.se/en/developers",
+  "repository": {
+    "url": "https://github.com/alexanderpersson3/weds-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.weds.se/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token issued for your isolated Weds.se workspace (format: Bearer <token>)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
