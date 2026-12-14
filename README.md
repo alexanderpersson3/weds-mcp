@@ -3,6 +3,7 @@
 Official Model Context Protocol (MCP) documentation, remote server manifests, and client examples for **[Weds.se](https://weds.se/en)** — an EU-hosted (Sweden) social media scheduler, unified inbox, and publishing platform operated by **Overjet AB**.
 
 - **Remote MCP Endpoint (Streamable HTTP):** `https://app.weds.se/mcp`
+- **Official MCP Registry:** `se.weds/mcp` ([v1.0.0 active](https://registry.modelcontextprotocol.io/v0.1/servers/se.weds%2Fmcp/versions/latest))
 - **Authentication:** Workspace- and account-scoped Bearer token (`Authorization: Bearer <token>`)
 - **Safety Model:** **Draft-only by default.** Grant `accounts.read`, `posts.read`, `posts.write`, `media.read`, `media.write` so Claude, ChatGPT, Grok, or Cursor can draft channel variants and upload media without ever publishing live without explicit human approval.
 - **Website:** [weds.se/en](https://weds.se/en) (English) · [weds.se](https://weds.se/) (Svenska)
