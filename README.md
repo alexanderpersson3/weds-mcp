@@ -1,5 +1,7 @@
 # Weds.se MCP Server
 
+[![Weds.se MCP connector](https://glama.ai/mcp/connectors/se.weds/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/se.weds/mcp)
+
 Official Model Context Protocol (MCP) documentation, remote server manifests, and client examples for **[Weds.se](https://weds.se/en)** — an EU-hosted (Sweden) social media scheduler, unified inbox, and publishing platform operated by **Overjet AB**.
 
 - **Remote MCP Endpoint (Streamable HTTP):** `https://app.weds.se/mcp`
