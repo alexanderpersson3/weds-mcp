@@ -23,7 +23,7 @@ Official Model Context Protocol (MCP) documentation, remote server manifests, an
    - **Team:** 119 SEK/mo (~€10.50 / ~$11.50, billed annually) — 20 channels, 5 users, 25 GB storage, unified inbox, webhooks
    - **Agency:** 279 SEK/mo (~€25 / ~$27, billed annually) — 60 channels, 15 users, 100 GB storage, SSO/OIDC, **built-in MCP server**
    - Every plan starts with a **14-day free trial, no credit card required** → [weds.se/en/register](https://weds.se/en/register)
-4. **7 Live Social Networks via Official OAuth 2.0:** Instagram (posts, carousels, Reels, first comments), Facebook Pages, Threads, YouTube, LinkedIn personal profiles, Bluesky, and Mastodon (with LinkedIn Company Pages, Google Business Profile, and TikTok Direct Post transparently listed under platform review).
+4. **8 Live Social Networks via Official OAuth 2.0:** Instagram (posts, carousels, Reels, first comments), Facebook Pages, Threads, YouTube, TikTok (Direct Post), LinkedIn personal profiles, Bluesky, and Mastodon (with LinkedIn Company Pages and Google Business Profile transparently listed under platform review).
 
 ---
 
@@ -122,7 +122,7 @@ Only tools whose required scope is granted on your token are exposed by `tools/l
 
 - [Weds.se vs Buffer](https://weds.se/en/compare/buffer) — Flat workspace tiers from ~€3.50/mo vs. per-channel pricing
 - [Weds.se vs Hootsuite](https://weds.se/en/compare/hootsuite) — 5–15 users included without Enterprise seat fees
-- [Weds.se vs Later](https://weds.se/en/compare/later) — Unlimited posts across 7 live networks hosted in Sweden
+- [Weds.se vs Later](https://weds.se/en/compare/later) — Unlimited posts across 8 live networks hosted in Sweden
 - [Weds.se vs Sprout Social](https://weds.se/en/compare/sprout-social) — Agency tier for 15 users at ~€25/mo total
 
 ---
